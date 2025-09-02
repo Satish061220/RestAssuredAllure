@@ -1,0 +1,1 @@
+{"uuid":"42bfaf03-ace8-4f7c-9659-46e1c8ced843","name":"com.example.RestAssuredFramework.GetAPITests","children":["0053dc17-f5b7-4757-9fda-20be194f97b5"],"befores":[{"name":"setup","status":"passed","stage":"finished","description":"","steps":[],"attachments":[],"parameters":[],"start":1756803100371,"stop":1756803100807}],"afters":[],"start":1756803100341,"stop":1756803104086}
